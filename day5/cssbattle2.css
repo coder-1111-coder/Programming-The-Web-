@@ -1,0 +1,115 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f6fc;
+  color: #4b205c;
+  line-height: 1.6;
+}
+
+/* Section Layout */
+.testimonials-section {
+  padding: 3rem 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 1100px;
+  width: 100%;
+  display: grid;
+  gap: 2rem;
+}
+
+/* Intro Text */
+.intro h1 {
+  font-size: 2rem;
+  color: #f1bc1b;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.intro p {
+  color: #6d5c74;
+  font-size: 1rem;
+  max-width: 450px;
+}
+
+/* Rating Cards */
+.ratings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.rating-card {
+  background-color: #f2e7fa;
+  padding: 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #2c043c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.testimonial {
+  background-color: #4b205c;
+  color: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.user-info img {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+}
+
+.user-info h3 {
+  font-size: 1rem;
+}
+
+.verified {
+  color: #d497f6;
+  font-size: 0.9rem;
+}
+
+.review {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .container {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .ratings {
+    justify-content: center;
+  }
+
+  .testimonials {
+    grid-column: span 2;
+  }
+}
