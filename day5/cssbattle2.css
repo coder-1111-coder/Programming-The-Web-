@@ -48,11 +48,11 @@ body {
 }
 
 .rating-card {
-  background-color: #f2e7fa;
+  background-color: #e7d4f5;
   padding: 1rem;
   border-radius: 10px;
   font-weight: 600;
-  color: #2c043c;
+  color: #1a0026;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -112,4 +112,12 @@ body {
   .testimonials {
     grid-column: span 2;
   }
+}
+@media (max-width: 500px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .intro h1 { font-size: 1.5rem; }
+  .intro p { font-size: 0.9rem; }
 }

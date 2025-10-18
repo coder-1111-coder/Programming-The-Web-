@@ -20,3 +20,10 @@ button.addEventListener("click", function() {
     alert("Item added to cart at price " + discountedprice);
     console.log("Item added to cart at price " + discountedprice);
 });
+var applyDiscountButton = document.getElementById("apply-discount");
+applyDiscountButton.addEventListener("click", function() {
+    var discountInput = document.getElementById("discount").value;      
+     var salePrice = listprice - (listprice * discountInput / 100);
+     var newDiscountedPrice = document.getElementsByClassName("current-price")[0].textContent = "$" + salePrice;
+     console.log("New discounted price is " + newDiscountedPrice);
+});
